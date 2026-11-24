@@ -1,0 +1,149 @@
+/* ==========================================================================
+   EDA Studio - open theme (Apache-2.0, part of this repository; the default build).
+
+   Calm and neutral: white cards on a light grey workspace, ink text, ONE accent (teal) for
+   interaction - primary buttons, links, focus, the current page - and colour otherwise only for
+   status (red = must change, amber = check, green = fine), always with an icon or a word.
+   System fonts only, so the build contains no font files. The palette matches the other
+   Sweden AI Factory tools (e.g. Local LLM Picker's open theme).
+
+   Components (styles/ui.css, styles/app.css and the module stylesheets) only use these tokens.
+   ========================================================================== */
+
+:root {
+  --font-ui: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-display: var(--font-ui);
+  --font-mono: ui-monospace, 'Cascadia Mono', 'Segoe UI Mono', 'SF Mono', Menlo, Consolas, monospace;
+  /* type scale: five sizes plus the mono overline */
+  --fs-label: 11px; /* mono capitals - overlines only */
+  --fs-meta: 12.5px; /* hints, captions, secondary text */
+  --fs-body: 14px;
+  --fs-title: 16px; /* card titles */
+  --fs-kpi: 22px; /* key numbers */
+  --fs-page: 26px; /* page title */
+  --r-s: 4px;
+  --r: 6px;
+  --r-l: 10px;
+}
+
+/* ---------------------------------------------------------------- light */
+:root,
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f4f6f6; /* workspace behind the cards */
+  --bg-2: #edf0f0;
+  --surface: #ffffff;
+  --surface-hi: #ffffff;
+  --surface-lo: #f6f7f7;
+  --well: #f1f3f3; /* quiet fills inside a card */
+
+  --text: #1d2326;
+  --text-2: #4c565b;
+  --text-3: #687277;
+  --text-4: #8a9397;
+  --line: #e1e5e6;
+  --line-2: #c5cccf;
+  --card-line: #dde2e3;
+
+  --accent: #0f766e;
+  --accent-hover: #0b5e58;
+  --accent-fill: #0f766e;
+  --on-accent: #ffffff;
+  --accent-soft: #e5f3f1;
+  --brand: #0f766e;
+
+  --good: #157a3c;
+  --good-soft: #e6f5eb;
+  --warn: #8a4b00;
+  --warn-mark: #e08a00;
+  --warn-soft: #fdf1dc;
+  --serious: #b42318;
+  --critical: #b42318;
+  --bad-soft: #fdeceb;
+
+  /* data colours (series, not status) */
+  --c1: #0f766e;
+  --c2: #23405e;
+  --c3: #a8475a;
+  --c4: #6c5a91;
+  --c5: #8fd1c6;
+  --c6: #e2aaa3;
+  --c7: #b8952c;
+  --c8: #7b858a;
+  --chart-grid: #e8ebec;
+  --chart-axis: #a1a9ad;
+  --chart-muted: #c8ced1;
+  /* chart scales: sequential (low -> high), diverging (negative -> 0 -> positive), missing values (few -> all) */
+  --seq-0: #eef7f5; --seq-1: #9fd6cd; --seq-2: #2c9a8e; --seq-3: #1d5f73; --seq-4: #23405e;
+  --div-0: #8e2f43; --div-1: #e2aaa3; --div-2: #f1f3f3; --div-3: #8fd1c6; --div-4: #0f5f59;
+  --miss-1: #fbe3e0; --miss-2: #e2aaa3; --miss-3: #b42318;
+
+  --scroll: #cdd3d5;
+  --shadow: rgba(16, 24, 28, 0.12);
+  --logo: #1d2326;
+}
+
+/* ---------------------------------------------------------------- dark */
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #121618;
+  --bg-2: #161b1d;
+  --surface: #181d20;
+  --surface-hi: #1e2427;
+  --surface-lo: #161b1d;
+  --well: #1e2427;
+
+  --text: #e7ebec;
+  --text-2: #bcc4c7;
+  --text-3: #98a2a6;
+  --text-4: #6f7a7e;
+  --line: #283033;
+  --line-2: #374246;
+  --card-line: #2c3437;
+
+  --accent: #3cb8ab;
+  --accent-hover: #63cbc0;
+  --accent-fill: #3cb8ab;
+  --on-accent: #0b1f1d;
+  --accent-soft: #15322f;
+  --brand: #3cb8ab;
+
+  --good: #5cc98a;
+  --good-soft: #163324;
+  --warn: #f0b44c;
+  --warn-mark: #f0b44c;
+  --warn-soft: #3a2e17;
+  --serious: #f2867c;
+  --critical: #f2867c;
+  --bad-soft: #3a1f1d;
+
+  --c1: #3cb8ab;
+  --c2: #8fb4d9;
+  --c3: #e2899a;
+  --c4: #b3a3d6;
+  --c5: #8fd1c6;
+  --c6: #e2aaa3;
+  --c7: #d9b85a;
+  --c8: #9aa3a7;
+  --chart-grid: #283033;
+  --chart-axis: #5b676b;
+  --chart-muted: #475256;
+  --seq-0: #15322f; --seq-1: #1d5f5a; --seq-2: #2c9a8e; --seq-3: #6fc6ba; --seq-4: #d5efeb;
+  --div-0: #e2aaa3; --div-1: #a8475a; --div-2: #283033; --div-3: #2c9a8e; --div-4: #8fd1c6;
+  --miss-1: #4a2522; --miss-2: #a8475a; --miss-3: #f2867c;
+
+  --scroll: #374246;
+  --shadow: rgba(0, 0, 0, 0.5);
+  --logo: #e7ebec;
+}
+
+/* ---------------------------------------------------------------- derived */
+:root {
+  --dot: color-mix(in srgb, var(--text) 12%, transparent);
+  --raise: 0 0 0 1px var(--card-line);
+  --raise-sm: 0 0 0 1px var(--line);
+  --raise-lg: 0 0 0 1px var(--card-line), 0 16px 40px var(--shadow);
+  --inset: inset 0 0 0 1px var(--line);
+  --inset-sm: inset 0 0 0 1px var(--line-2);
+  --dots: radial-gradient(circle at 1px 1px, var(--dot) 1px, transparent 1.4px);
+}

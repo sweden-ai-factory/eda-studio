@@ -1,0 +1,30 @@
+EDA Studio
+Copyright 2026 Benedikt Neyses
+
+Created with help from Claude (Anthropic).
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE.txt).
+
+The following are NOT covered by that licence and remain under the terms of their owners:
+
+1. Logos. The Sweden AI Factory logo (frontend/src/assets/sweden-ai-factory-on-*.webp) and the RISE,
+   Research Institutes of Sweden, mark and name are trademarks of their owners. They are shown in the
+   app to say where it comes from. Using them in other work needs permission from the owners.
+
+2. RISE design system. The branded release package (built with THEME=rise) contains the fonts
+   (Code Pro, Lato and Roboto Mono), colours and logo of the RISE design system. They are not part of
+   this repository's source and keep their own licence terms. The default build, made with the open
+   theme in frontend/src/theme/open/ (part of this repository and licensed under Apache 2.0), contains
+   none of them.
+
+3. Open-source components. The ready-to-use package bundles Python, its libraries and the user
+   interface libraries, each under its own licence. Their names, versions and full licence texts are
+   in THIRD-PARTY-NOTICES.txt, which is shipped with the package (tools/third_party_notices.py
+   regenerates it).
+
+4. Pre-trained models. The weights of TabICLv2 (BSD 3-Clause, Soda/Inria) and Chronos-2 (Apache 2.0,
+   Amazon) are not included. The app downloads them from Hugging Face on first use; they keep their
+   own licences.
+
+5. Third-party names. Names of products, models and companies mentioned in the app and its
+   documentation belong to their owners.

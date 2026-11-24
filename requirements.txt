@@ -1,0 +1,22 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+orjson>=3.10
+numpy>=2.0
+pandas>=2.2
+scipy>=1.13
+scikit-learn>=1.5
+openTSNE>=1.0
+# neural models (TabM, TimeXer); CPU build: pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.9
+# pre-trained models (weights are downloaded on first use): TabICLv2 (BSD-3), Chronos-2 (Apache-2.0)
+tabicl>=2.2,<3
+chronos-forecasting>=2.3,<3
+psutil>=5.9
+openpyxl>=3.1
+# browser launcher: tray icon
+pystray>=0.19,<1
+pillow>=10
+pyinstaller>=6.10
+pytest>=8
+httpx>=0.27

@@ -1,0 +1,29 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# user interface: dependencies and build output
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+
+# the theme of the branded release is not part of this repository (see NOTICE.txt)
+frontend/src/theme/rise/
+
+# packaging output (PyInstaller, release zip)
+build/
+dist/
+package_build/
+release/
+*.log
+
+# local tooling, notes and reports
+.claude/
+reports/
+research_notes/
+
+# operating system files
+.DS_Store
+Thumbs.db

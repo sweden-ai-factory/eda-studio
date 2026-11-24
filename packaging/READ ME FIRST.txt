@@ -1,0 +1,71 @@
+EDA Studio - interactive exploratory data analysis
+===================================================
+
+INSTALL (about 1 minute, no administrator rights needed)
+  1. Right-click the downloaded zip file -> "Extract All..." and choose a
+     permanent place, for example:  C:\Users\<you>\Documents\EDA Studio
+     (Do not run it from inside the zip file.)
+  2. Open the extracted "EDA Studio" folder and double-click
+     "Create shortcuts.cmd". This adds EDA Studio to your Desktop and
+     Start Menu. (Optional - you can also just double-click "EDA Studio.exe".)
+  3. Start EDA Studio.
+
+  First start only: Windows may show "Windows protected your PC", because the
+  program is not code-signed. Click "More info" -> "Run anyway".
+  If your company PC blocks it completely, ask IT to allow
+  "EDA Studio.exe" in the folder you extracted it to.
+
+HOW IT RUNS
+  EDA Studio opens in your default web browser (Edge, Chrome or Firefox).
+  It still runs entirely on your own computer: the browser only shows it,
+  nothing is sent over the internet.
+  While it runs, an EDA Studio icon sits in the taskbar's notification area
+  (bottom right, maybe behind the ^ arrow). Click it to open another tab;
+  right-click -> "Quit EDA Studio" to stop it. It also stops by itself about
+  two minutes after you close its last browser tab.
+  Open and Save use the normal Windows dialogs. If one does not appear,
+  look behind the browser window.
+
+REQUIREMENTS
+  - Windows 10 or 11, 64-bit
+  - A current web browser (Microsoft Edge is part of Windows)
+  - About 250 MB of disk space. No Python or other software is needed.
+
+GETTING STARTED
+  - "New project" -> pick a CSV or Excel file (rows = observations,
+    columns = variables) -> review the column roles -> choose methods ->
+    "Build analysis".
+  - Not sure? Click "Try the demo dataset" on the start screen.
+  - Press ? in the app for keyboard shortcuts. Right-click any chart to save
+    it as PNG/SVG or copy it.
+
+LICENSE
+  EDA Studio is open source under the Apache License 2.0: you may use,
+  change and share it freely, also commercially. It was created by
+  Benedikt Neyses (Sweden AI Factory) with help from Claude (Anthropic).
+  If you publish results obtained with EDA Studio, please cite it, e.g.:
+    "Data analysis was performed with EDA Studio (Benedikt Neyses, Sweden
+    AI Factory; https://github.com/sweden-ai-factory/eda-studio)."
+  Full terms: LICENSE.txt and NOTICE.txt. Open-source components:
+  THIRD-PARTY-NOTICES.txt. Source code:
+  https://github.com/sweden-ai-factory/eda-studio
+  Copyright 2026 Benedikt Neyses.
+
+YOUR DATA
+  - Everything runs on your own computer; no data is sent anywhere.
+  - Projects (.edaproj) contain the data itself - share them like the data.
+  - Settings and the recent-files list are stored in %APPDATA%\EDA Studio
+
+UPDATE
+  Close EDA Studio, delete the old "EDA Studio" folder, extract the new
+  version to the same place. Your projects and settings are kept.
+
+UNINSTALL
+  Delete the "EDA Studio" folder and its shortcuts (Desktop, Start Menu).
+  Optionally delete %APPDATA%\EDA Studio (settings, recent files).
+
+TROUBLESHOOTING
+  - "Open EDA Studio from its shortcut": you opened an old browser tab or
+    bookmark. Start EDA Studio again, or click its notification-area icon.
+  A log file is written to %APPDATA%\EDA Studio\eda_studio.log - please send
+  it along when reporting a problem.
