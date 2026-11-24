@@ -55,7 +55,7 @@ def main() -> None:
     args = ap.parse_args()
 
     RELEASE.mkdir(exist_ok=True)
-    zip_path = RELEASE / f"EDA Studio {version()} (Windows 64-bit).zip"
+    zip_path = RELEASE / f"EDA-Studio-{version()}-Windows-x64.zip"
     if not args.hash_only:
         make_zip(zip_path)
     if not zip_path.exists():

@@ -8,7 +8,7 @@ EDA Studio runs on your own Windows computer and opens in your web browser. Noth
 
 ## Download
 
-To use the app, download `EDA Studio <version> (Windows 64-bit).zip` from the [latest release](https://github.com/sweden-ai-factory/eda-studio/releases/latest), extract it and start `EDA Studio.exe` (the included `READ ME FIRST.txt` explains the details). No Python or other software is needed. The release package carries Sweden AI Factory and RISE branding.
+To use the app, download `EDA-Studio-<version>-Windows-x64.zip` from the [latest release](https://github.com/sweden-ai-factory/eda-studio/releases/latest), extract it and start `EDA Studio.exe` (the included `READ ME FIRST.txt` explains the details). No Python or other software is needed. The release package carries Sweden AI Factory and RISE branding.
 
 The repository holds the source. To change the app or build an unbranded copy, see [Build from source](#build-from-source).
 
@@ -127,7 +127,7 @@ Step by step, or to develop:
 * **Tests:** `.venv\Scripts\python -m pytest backend/tests`. The tests of the pre-trained models run only when their weights are available (`EDA_TEST_MODEL_DIR`).
 * **Release package:**
   1. `.venv\Scripts\pyinstaller eda_studio.spec --noconfirm --clean --distpath package_build/dist --workpath package_build/work`. Always use `--clean`, otherwise a changed icon is not embedded.
-  2. `.venv\Scripts\python tools\make_release.py` writes `release\EDA Studio <version> (Windows 64-bit).zip` and `release\SHA256SUMS.txt`.
+  2. `.venv\Scripts\python tools\make_release.py` writes `release\EDA-Studio-<version>-Windows-x64.zip` and `release\SHA256SUMS.txt`.
 * **Licences of the bundled components:** `.venv\Scripts\python tools\third_party_notices.py` regenerates `THIRD-PARTY-NOTICES.txt` and the list in the app's About dialog.
 * **App icon:** `.venv\Scripts\python tools\make_icon.py --theme <name> --color <hex>` draws `icon.ico` and `favicon.png` into the theme.
 
