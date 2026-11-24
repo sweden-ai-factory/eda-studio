@@ -1,6 +1,6 @@
 # EDA Studio
 
-Explore and model tabular data without programming. Load a CSV or Excel table, check the suggested column roles, pick the methods you need, and EDA Studio builds the analysis for you.
+Explore and model tabular data without programming. Load a CSV or Excel table, check the suggested column roles, pick the methods you need, and EDA Studio builds the analysis for you. EDA Studio offers data cleaning, typical univariate analysis methods and visualisations, descriptive statistics, multivariate analysis, clustering, predictive modelling, and even foundation models for tabular and time series data.
 
 EDA Studio runs on your own Windows computer and opens in your web browser. Nothing is uploaded: the analysis engine runs locally and the browser only shows it.
 
